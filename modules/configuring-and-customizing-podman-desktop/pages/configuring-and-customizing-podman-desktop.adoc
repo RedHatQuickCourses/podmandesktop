@@ -13,8 +13,8 @@ Podman Desktop allows for extensive configuration and customization to suit vari
 
 Configuring and Customizing Podman Desktop involves:
 
-* xref:red-hat-build-of-podman-desktop-installation-configuration-and-troubleshooting.adoc#_managing_container_engine_settings[Managing container engine settings] (memory, CPU, disk).
-* xref:red-hat-build-of-podman-desktop-installation-configuration-and-troubleshooting.adoc#_configuring_registries_and_image_pull_secrets[Configuring registries and image pull secrets].
-* xref:red-hat-build-of-podman-desktop-installation-configuration-and-troubleshooting.adoc#_setting_up_network_proxies[Setting up network proxies].
-* xref:red-hat-build-of-podman-desktop-installation-configuration-and-troubleshooting.adoc#_integrating_with_kubernetes_and_openshift_clusters[Integrating with Kubernetes and OpenShift clusters].
-* xref:red-hat-build-of-podman-desktop-installation-configuration-and-troubleshooting.adoc#_exploring_and_managing_extensions[Exploring and managing extensions].
+* xref:managing-container-engine-settings-memory-cpu-disk.adoc[Managing container engine settings] (memory, CPU, disk).
+* xref:configuring-registries-and-image-pull-secrets.adoc[Configuring registries and image pull secrets].
+* xref:setting-up-network-proxies.adoc[Setting up network proxies].
+* xref:integrating-with-kubernetes-and-openshift-clusters.adoc[Integrating with Kubernetes and OpenShift clusters].
+* xref:exploring-and-managing-extensions.adoc[Exploring and managing extensions].
